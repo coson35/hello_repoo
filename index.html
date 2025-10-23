@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>자기소개 | Your Name</title>
+  <meta name="description" content="소개, 경력, 프로젝트, 연락처" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <button id="themeToggle" class="theme-toggle" aria-label="테마 전환">
+      <span class="sun">☀️</span>
+      <span class="moon">🌙</span>
+    </button>
+  </header>
+  <main class="container">
+    <section class="intro">
+      <img src="./assets/avatar.svg" alt="프로필 아바타" class="avatar" />
+      <h1>안녕하세요, <span class="accent">Your Name</span>입니다.</h1>
+      <p class="subtitle">Frontend 개발자 · 사용자 경험에 진심인 문제 해결러</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#projects">프로젝트 보기</a>
+        <a class="btn outline" href="#contact">연락하기</a>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <h2>소개</h2>
+      <p>사용자 중심의 인터페이스와 견고한 프론트엔드 아키텍처에 관심이 많습니다. 접근성과 성능을 고려한 UI를 만들고, 데이터 기반의 개선을 즐깁니다.</p>
+      <ul class="facts">
+        <li>주요 스택: TypeScript, React, Node.js</li>
+        <li>관심사: 디자인 시스템, 성능 최적화, 웹 접근성</li>
+        <li>취미: 러닝, 사진, 커피</li>
+      </ul>
+    </section>
+    <section class="projects" id="projects">
+      <h2>프로젝트</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Project A</h3>
+          <p>반응형 디자인과 접근성을 고려한 컴포넌트 라이브러리.</p>
+          <a class="link" href="#">깃허브 보기 →</a>
+        </article>
+        <article class="card">
+          <h3>Project B</h3>
+          <p>실시간 데이터 시각화를 제공하는 대시보드.</p>
+          <a class="link" href="#">데모 보기 →</a>
+        </article>
+        <article class="card">
+          <h3>Project C</h3>
+          <p>AI를 활용한 생산성 보조 도구.</p>
+          <a class="link" href="#">자세히 보기 →</a>
+        </article>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <h2>연락처</h2>
+      <ul class="contact-list">
+        <li><a href="mailto:you@example.com">you@example.com</a></li>
+        <li><a href="https://github.com/yourname" target="_blank" rel="noreferrer">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/yourname" target="_blank" rel="noreferrer">LinkedIn</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer">© <span id="year"></span> Your Name</footer>
+  <script src="./script.js"></script>
+</body>
+</html>
